@@ -32,7 +32,7 @@ Monthly at the time of smart contract creation/renewal, based on current [merit]
 
 * solves single-point-of-failure
 
-* allows for [review/rating system](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system), where "worker" is defined as someone who has committed to delivering a specific result described in the smart contract's Github repository (an admin must create a Github page containing the company's smart contract repositories so they can manage the members of smart contracts) (outsiders can contribute forks/pull requests to projects, they just don't have to deliver any results, nor do they have to be rewarded)
+* allows for [merit system](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system)
 
 * solves HR/customer service/regulation/bureaucracy
 
@@ -52,17 +52,21 @@ For example, in the case of Disclosure Exchange:
 
 ## Merit System
 
-* The project funds are distributed among the workers according to smart contracts that are:
-i. viewable only by members of their repository (on say, Github or Google Docs or a server)
+* Project funds are distributed among workers according to the above smart contracts, which are:
+
+i. viewable only by the parties of that smart contract (on say, a Github repository or Google doc or private server)
+
 ii. renewed monthly based on merit (for example, see how contracting platforms like Gitcoin, Wyzant, Colony, etc. work)
 
-* Workers include: Admins, devs, advisors, or any member of a smart contract repository who has committed to delivering a specific result described in the repository (for example, see how Aragon Flock proposals like Autark work), including the customer for that smart contract. 
+* A "worker" is defined as: any member of a smart contract's repository who has committed to delivering a specific result described in that repository (for example, see how Aragon Flock proposals like Autark work). This includes admins, devs, advisors, and the customer for that smart contract (outsiders can contribute forks/pull requests to projects, they just don't have to deliver any results, nor do they have to be rewarded).
+
+* An admin must create the DAO's smart contract Github page or Google Drive or private server and put the smart contracts into repositories so they can manage members (customers and workers).
 
 * All workers in a particular smart contract repository can rate/review each other any time by posting it as a comment in that repository.
 
 * The DAO's smart contract Github page admin doesn't have to follow this rule, but there are strong reasons for them to base their decisions on it:
 
-"worker's average rating / sum of all average ratings = worker's share of smart contract's transaction fees"
+"worker's current average rating / sum of all average ratings = worker's share of new smart contract's transaction fees"
 
 * All workers’ repositories/histories/reviews/ratings are connected to their Github profile, so unsatisfactory ratings make them a LOT less competitive relative to the plethora of highly rated customers and workers out there.
 
@@ -70,7 +74,15 @@ ii. renewed monthly based on merit (for example, see how contracting platforms l
 
 The only way voting can be fair is if there are no votes involved. It is key that this process is continuous and self-amending:
 
-1. Anyone makes a proposal anytime by sending a pull request to, or making a fork/branch from, the current repository and directly working on that.
+1. Anyone makes a proposal anytime by:
+
+i. sending a pull request to
+
+or 
+
+ii. making a fork/branch from
+
+the current repository and directly working on that.
 
 2. Anyone votes for a proposal anytime by contributing to it. 
 
