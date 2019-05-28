@@ -1,115 +1,80 @@
-Combining ideas from Native discussions, CO Blockchain discussions, the Native whitepaper, the literature (sources listed below), Vitalik Buterin, blockchains like Gitcoin, DAOs like Aragon, platforms like Wyzant, and the community in general, we have the following draft of a funding and voting system:
+Combining ideas from Native discussions, NY blockchain week, CO Blockchain discussions, the literature (sources listed below), Vitalik Buterin, blockchains like Gitcoin, DAOs like Aragon, platforms like Wyzant, and the community in general, we have the following draft of a simple DAO:
 
 ## Funding
 
-1. A DAO's members consist of some or all of the following: a) a team who works on a project and b) investors who contribute funds.
+To be sustainable, funding must come directly from the DAO's product and/or service itself:
 
-2. Each investment takes the form of a smart contract/payment channel/EIP1337 subscription/escrow wallet/self-destructing ERC721/etc. which must specify beforehand:
+1. Customer pays monthly service fee in cryptocurrency --> smart contract --> DAO's project fund
 
-a) how the funds are split between the equity ("reserve") fund and the project ("community") fund
+2. Customer receives monthly service
 
-b) how the community funds are split between the team members
+For example, in the case of Disclosure Exchange:
 
-c) the timeline for payment
+1. Customer pays cryptocurrency + .5% monthly service fee (+ any exchange/gas fees) --> smart contract --> project fund
 
-d) the amount of the community fund, reserve fund, and DAO tokens now owned by each member of the DAO
+2. Customer receives DISC30 cryptocurrencies (dynamically updated) --> smart contract --> 3rd-party custodial wallet
 
-3. For example, see how traditional businesses divvy up Angel investments and Series A, B, C seed funds (https://www.investopedia.com/articles/personal-finance/102015/series-b-c-funding-what-it-all-means-and-how-it-works.asp) and how decentralized versions of those use token bonding curves to divvy up investments at any time (https://blog.goodaudience.com/rewriting-the-story-of-human-collaboration-c33a8a4cd5b8).
+3. Customer can withdraw funds anytime --> smart contract --> customer's wallet
 
-We implement the above in a way that ensures 1) the value of tokens increases over time and 2) all tokens are always fully backed by the reserve: 
+4. Customer pays withdrawal fee --> smart contract --> project fund
 
-Prospective members can
+**Q: How do we decide/redetermine rules/fees/distribution of project funds?**
 
-a) contribute work to projects and receive a portion of the community funds
+**A:**
 
-and/or
+Transparently
 
-b) contribute funds to the reserve and community funds and receive minted tokens at the exchange rate ("token value") At the Time of Investment.
+Monthly at the time of smart contract creation/renewal, based on current [merit](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system)
 
-**Anyone can contribute (become a member) at any time, either as an investor or worker.**
+**Open source...**
+ 
+* attracts customers and contributors
 
-The price to buy a token ("buy price") increases over time and is set by a bonding curve: p(t) = buy price at time t.
+* solves single-point-of-failure
 
-When an investor contributes Z amount of funds at time T, they specify through a smart contract that:
+* allows for [review/rating system](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system), where "worker" is defined as someone who has committed to delivering a specific result described in the smart contract's Github repository (an admin must create a Github page containing the company's smart contract repositories so they can manage the members of smart contracts) (outsiders can contribute forks/pull requests to projects, they just don't have to deliver any results, nor do they have to be rewarded)
 
-i. An amount w from Z plus an additional amount y (to balance the reserve, determined below) from Z goes to the reserve fund.
+* solves HR/customer service/regulation/bureaucracy
 
-ii. The remaining Z - w - y goes to the community fund according to the timeline and distribution of the investor's choice.
+* is transparent
 
-iii. In exchange, the investor receives w worth of tokens, each having a value of p(T). That is, they receive w/p(T) tokens.
+For example, in the case of Disclosure Exchange: 
 
-iv. The investor can sell their tokens (burn them in exchange for reserve funds) at any time, at the exchange rate ("token value") At the Time of Sell.
+* For usability and the above reasons, we will code the trading of DISC30 in the form of a GUI that the customer can download and run themselves. 
 
-The token value at time t must equal (total reserve funds) ÷ (total existing tokens), which must equal p(T) at time T. Thus y is determined as follows:
+* For fee enforcement, we will keep the exchange api keys we use closed-source. Before completing the trade with the api keys, our code will verify that the customer's wallet has a valid smart contract with Disclosure Exchange or else create one for them.
 
-v(t) = token value at time t = r(t)/m(t)
-r(t) = total reserve funds at time t
-m(t) = total tokens at time t
-r(T-) = total reserve funds at time T prior to the investor's investment
-m(T-) = total tokens at time T prior to the investor's investment
-v(T+) = token value at time T after the investor's investment = [r(T-) + w + y]/[m(T-) + w/p(T)] = p(T)
-So:
-[r(T-) + w + y]/[m(T-) + w/p(T)] = p(T)
-r(T-) + w + y = p(T)[m(T-) + w/p(T)] = p(T)m(T-) + w
-y = p(T)m(T-) - r(T-)
+* Fees are waived during the beta testing period.
 
-For example, if the first investor contributes $5,000 to the reserve and $5,000 to the community fund, and the price of tokens is $1/token, they now own 5,000 tokens valued at $1 each.
+* The only Terms of Use are: customer agrees to pay, we agree to deliver the product/service and pay the workers.
 
-If the next investor contributes $10,000 + y to the reserve and $10,000 - y to the community fund, and the price of tokens is now $2/token, the second investor now owns 5,000 tokens valued at $2 each and the first investor now owns 5,000 tokens valued at $2 each. 
+**This solves sustainability, paywalls, ads, middlemen, ponzi schemes, etc. and is fair to early investors/later investors/founding members/team members/customers.**
 
-All 10,000 existing tokens are backed by $20,000 in the reserve, so y = $5,000, so $15,000 of the second investor's contribution goes to the reserve and the remaining $5,000 goes to the community fund.
+## Merit System
 
-**Anyone can be an investor, and they choose where their investment goes and how much.**
+* The project funds are distributed among the workers according to smart contracts that are:
+i. viewable only by members of their repository (on say, Github or Google Docs or a server)
+ii. renewed monthly based on merit (for example, see how contracting platforms like Gitcoin, Wyzant, Colony, etc. work)
 
-If the second investor had contributed twice as much, $25,000 would go to the reserve and $15,000 would go the community fund, and the second investor would now own 10,000 tokens valued at $2 each and the first investor would now own 5,000 token valued at $2 each. 
+* Workers include: Admins, devs, advisors, or any member of a smart contract repository who has committed to delivering a specific result described in the repository (for example, see how Aragon Flock proposals like Autark work), including the customer for that smart contract. 
 
-### TO DO:
+* All workers in a particular smart contract repository can rate/review each other any time by posting it as a comment in that repository.
 
-* Back the token value by the product (revenues), not the future investors (ponzi scheme).
-* Stocks, Derivatives, Options, Futures
+* The DAO's smart contract Github page admin doesn't have to follow this rule, but there are strong reasons for them to base their decisions on it:
 
-This incentivizes members to invest earlier, increase the value of the organization, invest more (they still get the same amount w of their investment in fully backed tokens, and now a greater % of their investment goes to the community projects which increase the value of the organization), and not sell their tokens for cheap on other exchanges.
+"worker's average rating / sum of all average ratings = worker's share of smart contract's transaction fees"
 
-4.  Any member can sell their membership tokens (which get burned) for reserve funds at any time for the sell value/exchange rate At the Time of Sell (quit). Again this uses the smart contract/pricing described in 2-3.
-
-5. The community/project funds pay for expenses/contributions according to the timeline specified. For example, see how contracting platforms like Gitcoin, Wyzant, Colony, etc. work. Our understanding is:
-
-## Rating
-
-For a Platform Fee:  
-Customer chooses their own timeline for paying worker.
-
-By Default:  
-
-i. Customer funds are locked in escrow upon acceptance of a worker/contract
-
-and
-
-ii. 50% is automatically paid upon worker's work submission
-
-which
-
-iii. automatically unlocks customer's review (optional) and rating (scale of 1 to 3) capability
-
-and 
-
-iv. the remaining 50% is automatically paid upon a rating of 3, or 25% is paid upon a rating of 2, or 0% is paid upon a rating of 1
-
-which
-
-v. automatically unlocks the worker's review (optional) and rating (scale of 1 to 3) capability.
-
-All customers' and workers’ average ratings/project histories/submissions/reviews are displayed prominently on their profile, so unsatisfactory ratings make them a LOT less competitive relative to the plethora of highly rated customers and workers out there.
+* All workers’ repositories/histories/reviews/ratings are connected to their Github profile, so unsatisfactory ratings make them a LOT less competitive relative to the plethora of highly rated customers and workers out there.
 
 ## Voting
 
 The only way voting can be fair is if there are no votes involved. It is key that this process is continuous and self-amending:
 
-1. Anyone makes a proposal anytime by making a fork/branch from the current project and directly working on that.
+1. Anyone makes a proposal anytime by sending a pull request to, or making a fork/branch from, the current repository and directly working on that.
 
-2. Anyone votes for a proposal anytime by becoming an investor or team member of that project, using the same process described by Funding 1-5. 
+2. Anyone votes for a proposal anytime by contributing to it. 
 
-The above by design addresses continuity, funding, decentralization, consensus, futarchy, meritocracy, plutarchy, corruption (51% attack, collusion, nepotism, bribery, ad abuse...), innovation, transparency, trustlessness, security (money laundering, sybil attack, prejudice, anonymity, single point of failure...), HR, customer service, etc.
+The above by design addresses continuity, decentralization, consensus, futarchy, meritocracy, plutarchy, corruption (51% attack, collusion, nepotism, bribery, data abuse...), innovation, transparency, privacy, security (money laundering, sybil attack, prejudice, anonymity, single point of failure...), etc.
 
 ## Other Use Cases
 ### I. "Decentralized Patreon" (*Currencyless* DAO)
