@@ -86,7 +86,7 @@ the current repository and directly working on that.
 
 2. Anyone votes for a proposal anytime by contributing to it. 
 
-The above by design addresses continuity, decentralization, consensus, futarchy, meritocracy, plutarchy, corruption (51% attack, collusion, nepotism, bribery, data abuse...), innovation, transparency, privacy, security (money laundering, sybil attack, prejudice, anonymity, single point of failure...), etc.
+**The above by design addresses continuity, decentralization, consensus, futarchy, meritocracy, plutarchy, corruption (51% attack, collusion, nepotism, bribery, data abuse...), innovation, transparency, privacy, security (money laundering, sybil attack, prejudice, anonymity, single point of failure...), etc.**
 
 ## Other Use Cases
 ### I. "Decentralized Patreon" (*Currencyless* DAO)
