@@ -28,9 +28,9 @@ For example, in the case of Disclosure Exchange:
 
 **A:**
 
-Transparently
+*Transparently
 
-Monthly at the time of smart contract creation/renewal, based on current [merit](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system).
+*Monthly at the time of smart contract creation/renewal, based on current [merit](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system).
 
 **Free Open Source Code:**
  
@@ -52,7 +52,7 @@ For usability and the above reasons, we will provide the free open source code f
 
 * saves time for customers
 
-* attracts servicers and founders
+* attracts founders/servicers
 
 For example, in the case of Disclosure Exchange:
 
@@ -70,7 +70,13 @@ all parties are incentivized to achieve a positive sum outcome through a series 
 
 **Terms of Use**
 
-The only Terms of Use are: customer agrees to abide by the software license and/or pay the DAO, DAO agrees to pay the contributors, contributors agree to deliver the product and/or service.
+The only terms of use are: 
+
+*customer agrees to abide by the software license and/or pay the DAO
+
+*DAO agrees to pay the contributors/servicers
+
+*contributors/servicers agree to deliver the product/services
 
 **This solves sustainability, paywalls, ads, middlemen, ponzi schemes, etc, is fair to sponsors/customers/found/team members, and allows us to keep our code open source and free, and our service ideal-driven and quality-focused.**
 
