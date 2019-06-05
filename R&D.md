@@ -32,7 +32,7 @@ Transparently
 
 Monthly at the time of smart contract creation/renewal, based on current [merit](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system).
 
-** Open Source Code:**
+**Free Open Source Code:**
  
 * attracts customers and contributors
 
@@ -66,9 +66,10 @@ iii. Disclosure Exchange will be a registered investment advisor with the SEC
 
 iv. the registration is subject to renewal
 
-all parties are incentivized tO achieve a positive sum outcome through a series of checks and balances.
+all parties are incentivized to achieve a positive sum outcome through a series of checks and balances.
 
 **Terms of Use**
+
 The only Terms of Use are: customer agrees to abide by the software license and/or pay the DAO, DAO agrees to pay the contributors, contributors agree to deliver the product and/or service.
 
 **This solves sustainability, paywalls, ads, middlemen, ponzi schemes, etc, is fair to sponsors/customers/found/team members, and allows us to keep our code open source and free, and our service ideal-driven and quality-focused.**
