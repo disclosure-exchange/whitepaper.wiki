@@ -2,17 +2,17 @@ Combining ideas from Aragon discussions, Native discussions, NY blockchain week,
 
 ## Funding
 
-To be sustainable, funding must come directly from the DAO's product and/or service itself. To be fair to customers and workers, we use a combined sponsorship/service fee funding mechanism:
+To be sustainable, funding must come directly from the DAO's products and/or services themselves. To be fair to customers and workers, we use a sponsorship and/or service fee combined funding mechanism:
 
 **Sponsorship**
 
-Any individual, business, or organization that feels they benefit from this can donate to the DAO project fund in return for being featured on our webpage as a sponsor.
+Any individual, business, or organization that feels they benefit from a project of the DAO can donate to the project fund in return for being featured on the project webpage(s) as a sponsor.
 
 For example, in the case of Disclosure Exchange the tiers could be determined like the following: https://webpack.js.org
 
 **Service Fee**
 
-If the customer would like additional services besides the OSS software, they can pay a monthly service fee to the DAO project fund in return for monthly service.
+If the customer would like additional services besides OSS software, they can pay a monthly service fee to the project fund in return for monthly service.
  
 For example, in the case of Disclosure Exchange:
 
@@ -30,7 +30,7 @@ For example, in the case of Disclosure Exchange:
 
 * Transparently
 
-* Monthly at the time of smart contract creation/renewal, based on current [merit](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system).
+* Monthly at the time of smart contract creation/renewal, based on [merit](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system).
 
 ## Products/Services
 
@@ -54,7 +54,7 @@ For usability and the above reasons, we will provide the free open source code f
 
 * saves time for customers
 
-* attracts founders/servicers
+* attracts service providers
 
 For example, in the case of Disclosure Exchange:
 
@@ -68,17 +68,17 @@ iii. Disclosure Exchange will be a registered investment advisor with the SEC
 
 iv. the registration is subject to renewal
 
-all parties are incentivized to achieve a positive sum outcome through a series of checks and balances.
+all parties are incentivized to achieve a positive sum outcome through this series of checks and balances.
 
 **Terms of Use**
 
 The only terms of use are: 
 
-* customer agrees to abide by the software license and/or pay the DAO
+* customer agrees to abide by the software license and/or pay the DAO project fund
 
-* DAO agrees to pay the contributors/servicers
+* DAO project agrees to pay the project members (contributors, service providers)
 
-* contributors/servicers agree to deliver the product/services
+* project members agree to deliver the products and/or services
 
 **This solves sustainability, paywalls, ads, middlemen, ponzi schemes, etc, is fair to sponsors/customers/found/team members, keeps our code open source and free, and keeps our services ideal-driven and quality-focused.**
 
@@ -90,13 +90,13 @@ i. the project github repository
 
 ii. the wallet address of the project fund
 
-2. Any member of the DAO can become a project member (receive funds according to their merit) by adding their wallet address (if someone wants to contribute but not receive a merit rating/funds they can directly fork/PR/join on the github)
+2. Any member of the DAO can become a project member (receive funds according to their merit) by adding their wallet address to the project (if someone wants to contribute but not receive a merit rating/funds they can directly fork/PR/join on the github)
 
 3. Each month, 
 
 i. each project member's merit is determined based on their contributions (by some combination of voting/ratings/reviews/Github metrics)
 
-ii. the project funds are allocated according to (member's merit)/(sum of all members' merits) = fraction of project funds allocated to member
+ii. the project funds are allocated according to (project member's merit)/(sum of all project members' merits) = fraction of project funds allocated to project member
 
 4. All of the above are displayed publicly on the DAO's website
 
