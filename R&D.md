@@ -40,7 +40,7 @@ For example, in the case of Disclosure Exchange:
 
 * solves single-point-of-failure
 
-* allows for [merit] metrics(https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system)
+* allows for [merit](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system) metrics
 
 * solves HR/customer service/regulation/bureaucracy
 
