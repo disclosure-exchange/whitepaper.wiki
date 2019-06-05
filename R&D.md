@@ -32,7 +32,7 @@ For example, in the case of Disclosure Exchange:
 
 * Monthly at the time of smart contract creation/renewal, based on current [merit](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system).
 
-**Free Open Source Code:**
+**Free OSS:**
  
 * attracts customers and contributors
 
@@ -48,7 +48,7 @@ For example, in the case of Disclosure Exchange:
 
 For usability and the above reasons, we will provide the free open source code for dynamic indexing and optimal trading of DISC30 in the form of a GUI that the customer can download and run themselves. 
 
-**Service Fee-Based Service:**
+**Fee-Based Services:**
 
 * saves time for customers
 
@@ -82,23 +82,21 @@ The only terms of use are:
 
 ## Merit System
 
-* Project funds are distributed among workers according to the above smart contracts, which are:
+1. Any member of the DAO can create a project in the DAO by specifying:
 
-i. viewable only by the parties of that smart contract (on say, a Github repository or Google doc or private server)
+i. the project github repository
 
-ii. renewed monthly based on merit (for example, see how contracting platforms like Gitcoin, Wyzant, Colony, etc. work)
+ii. the wallet address of the project fund
 
-* A "worker" is defined as: any member of a smart contract's repository who has committed to delivering a specific result described in that repository (for example, see how Aragon Flock proposals like Autark work). This includes admins, devs, advisors, and the customer for that smart contract (outsiders can contribute forks/pull requests to projects, they just don't have to deliver any results, nor do they have to be rewarded).
+2. Any member of the DAO can become a project member (receive funds according to their merit) by adding their wallet address (if someone wants to contribute but not receive a merit rating/funds they can directly fork/PR/join on the github)
 
-* An admin must create the DAO's smart contract Github page or Google Drive or private server and put the smart contracts into repositories so they can manage members (customers and workers).
+3. Each month, 
 
-* All workers in a particular smart contract repository can rate/review each other any time by posting it as a comment in that repository.
+i. each project member's merit is determined based on their contributions (by some combination of voting/ratings/reviews/Github metrics)
 
-* The DAO's smart contract Github page admin doesn't have to follow this rule, but there are strong reasons for them to base their decisions on it:
+ii. the project funds are allocated according to (member's merit)/(sum of all members' merits) = fraction of project funds allocated to member
 
-"worker's current average rating / sum of all average ratings = worker's share of new smart contract's transaction fees"
-
-* All workers’ repositories/histories/reviews/ratings are connected to their Github profile, so unsatisfactory ratings make them a LOT less competitive relative to the plethora of highly rated customers and workers out there.
+4. All of the above are displayed publicly on the DAO's website
 
 ## Voting
 
