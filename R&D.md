@@ -72,11 +72,11 @@ all parties are incentivized to achieve a positive sum outcome through a series 
 
 The only terms of use are: 
 
-*customer agrees to abide by the software license and/or pay the DAO
+* customer agrees to abide by the software license and/or pay the DAO
 
-*DAO agrees to pay the contributors/servicers
+* DAO agrees to pay the contributors/servicers
 
-*contributors/servicers agree to deliver the product/services
+* contributors/servicers agree to deliver the product/services
 
 **This solves sustainability, paywalls, ads, middlemen, ponzi schemes, etc, is fair to sponsors/customers/found/team members, and allows us to keep our code open source and free, and our service ideal-driven and quality-focused.**
 
