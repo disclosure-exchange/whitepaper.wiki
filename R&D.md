@@ -49,9 +49,13 @@ For example, in the case of Disclosure Exchange:
 * For usability and the above reasons, we will provide the free open source code for dynamic indexing and optimal trading of DISC30 in the form of a GUI that the customer can download and run themselves. 
 
 * If the customer does not wish to create their own 130 api keys with 130 exchanges, and would like the dynamic indexing and optimal trading to be continuous and automated, they can pay a 0.5% monthly service fee in return for this service. Since 
+
 i. the service fee is a percentage of the customer's fund holdings
+
 ii. the service is renewed monthly
+
 iii. Disclosure Exchange will be a registered investment advisor with the SEC
+
 iv. the registration is subject to renewal
 all parties are incentivized tO achieve a positive sum outcome through a series of checks and balances.
 
