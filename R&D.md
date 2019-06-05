@@ -112,7 +112,7 @@ or
 
 ii. making a fork/branch from
 
-the current repository and directly working on that.
+the current repository, associating it with a DAO project, and directly working on that.
 
 2. Anyone votes for a proposal anytime by contributing to it. 
 
