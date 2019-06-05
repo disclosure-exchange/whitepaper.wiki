@@ -28,9 +28,9 @@ For example, in the case of Disclosure Exchange:
 
 **A:**
 
-*Transparently
+* Transparently
 
-*Monthly at the time of smart contract creation/renewal, based on current [merit](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system).
+* Monthly at the time of smart contract creation/renewal, based on current [merit](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system).
 
 **Free Open Source Code:**
  
