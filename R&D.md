@@ -40,7 +40,7 @@ For example, in the case of Disclosure Exchange:
 
 * solves single-point-of-failure
 
-* allows for [merit system](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system)
+* allows for [merit] metrics(https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system)
 
 * solves HR/customer service/regulation/bureaucracy
 
@@ -58,7 +58,7 @@ For usability and the above reasons, we will provide the free open source code f
 
 For example, in the case of Disclosure Exchange:
 
-If the customer does not wish to create their own 130 api keys with 130 exchanges, and would like the dynamic indexing and optimal trading to be continuous and automated, they can pay a 0.5% monthly service fee in return for this service. Since 
+If the customer does not wish to create their own 130 api keys with 130 exchanges, and would like the indexing and trading to be continuous and automated, they can pay a 0.5% monthly service fee in return for this service. Since 
 
 i. the service fee is a percentage of the customer's fund holdings
 
@@ -74,11 +74,11 @@ all parties are incentivized to achieve a positive sum outcome through this seri
 
 The only terms of use are: 
 
-* customer agrees to abide by the software license and/or pay the DAO project fund
+1. customer agrees to abide by the software license and/or pay the DAO project fund
 
-* DAO project agrees to pay the project members (contributors, service providers)
+2. DAO project agrees to pay the project members (contributors, service providers)
 
-* project members agree to deliver the products and/or services
+3. project members agree to deliver the products and/or services
 
 **This solves sustainability, paywalls, ads, middlemen, ponzi schemes, etc, is fair to sponsors/customers/found/team members, keeps our code open source and free, and keeps our services ideal-driven and quality-focused.**
 
@@ -86,17 +86,19 @@ The only terms of use are:
 
 1. Any member of the DAO can create a project in the DAO by specifying:
 
-i. the project github repository
+i. the project Github repository
 
 ii. the wallet address of the project fund
 
-2. Any member of the DAO can become a project member (receive funds according to their merit) by adding their wallet address to the project (if someone wants to contribute but not receive a merit rating/funds they can directly fork/PR/join on the github)
+2. Any member of the DAO can become a project member (receive funds according to merit) by adding their wallet address to the project (if someone wants to contribute but not receive merit ratings/funds they can directly fork/PR/join on the Github)
 
 3. Each month, 
 
 i. each project member's merit is determined based on their contributions (by some combination of voting/ratings/reviews/Github metrics)
 
-ii. the project funds are allocated according to (project member's merit)/(sum of all project members' merits) = fraction of project funds allocated to project member
+ii. the project funds are distributed according to 
+
+(project member's merit)/(sum of all project members' merits) = fraction of project funds received project member
 
 4. All of the above are displayed publicly on the DAO's website
 
