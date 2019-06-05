@@ -1,13 +1,19 @@
-Combining ideas from Native discussions, NY blockchain week, CO Blockchain discussions, the literature (sources listed below), Vitalik Buterin, blockchains like Gitcoin, DAOs like Aragon, platforms like Wyzant, and the community in general, we have the following draft of a simple DAO:
+Combining ideas from Aragon discussions, Native discussions, NY blockchain week, CO Blockchain discussions, the literature (sources listed below), Vitalik Buterin, blockchains like Gitcoin, DAOs like Aragon, platforms like Wyzant, Github projects, and the community in general, we have the following draft of a simple DAO:
 
 ## Funding
 
-To be sustainable, funding must come directly from the DAO's product and/or service itself:
+To be sustainable, funding must come directly from the DAO's product and/or service itself. To be fair to customers and workers, we employ a combination of sponsorship and service fee funding mechanisms:
 
-1. Customer pays monthly service fee in cryptocurrency --> smart contract --> DAO's project fund
+**Sponsorship**
 
-2. Customer receives monthly service
+Any individual, business, or organization that feels they benefit from this can donate to the DAO project fund in return for being featured on our webpage as a sponsor.
 
+For example, in the case of Disclosure Exchange the tiers could be determined like the following: https://webpack.js.org
+
+**Service Fee**
+
+If the customer would like additional services besides the OSS software, they can pay a monthly service fee to the DAO project fund in return for monthly service.
+ 
 For example, in the case of Disclosure Exchange:
 
 1. Customer pays cryptocurrency + .5% monthly service fee (+ any exchange/gas fees) --> smart contract --> project fund
@@ -26,7 +32,7 @@ Transparently
 
 Monthly at the time of smart contract creation/renewal, based on current [merit](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system)
 
-**Open source...**
+**Why Open Source:**
  
 * attracts customers and contributors
 
@@ -48,7 +54,7 @@ For example, in the case of Disclosure Exchange:
 
 * The only Terms of Use are: customer agrees to pay, we agree to deliver the product/service and pay the workers.
 
-**This solves sustainability, paywalls, ads, middlemen, ponzi schemes, etc. and is fair to early investors/later investors/founding members/team members/customers.**
+**This solves sustainability, paywalls, ads, middlemen, ponzi schemes, etc, is fair to early investors/later investors/founding members/team members/customers, and allows us to keep our code open source and free, and our service ideal-driven and quality-focused.**
 
 ## Merit System
 
