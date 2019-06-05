@@ -32,6 +32,8 @@ For example, in the case of Disclosure Exchange:
 
 * Monthly at the time of smart contract creation/renewal, based on current [merit](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system).
 
+## Products/Services
+
 **Free OSS:**
  
 * attracts customers and contributors
@@ -78,7 +80,7 @@ The only terms of use are:
 
 * contributors/servicers agree to deliver the product/services
 
-**This solves sustainability, paywalls, ads, middlemen, ponzi schemes, etc, is fair to sponsors/customers/found/team members, and allows us to keep our code open source and free, and our service ideal-driven and quality-focused.**
+**This solves sustainability, paywalls, ads, middlemen, ponzi schemes, etc, is fair to sponsors/customers/found/team members, keeps our code open source and free, and keeps our services ideal-driven and quality-focused.**
 
 ## Merit System
 
