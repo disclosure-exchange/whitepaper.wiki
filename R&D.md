@@ -2,7 +2,7 @@ Combining ideas from Aragon discussions, Native discussions, NY blockchain week,
 
 ## Funding
 
-To be sustainable, funding must come directly from the DAO's product and/or service itself. To be fair to customers and workers, we employ a combination of sponsorship and service fee funding mechanisms:
+To be sustainable, funding must come directly from the DAO's product and/or service itself. To be fair to customers and workers, we use a combined sponsorship/service fee funding mechanism:
 
 **Sponsorship**
 
@@ -30,7 +30,7 @@ For example, in the case of Disclosure Exchange:
 
 Transparently
 
-Monthly at the time of smart contract creation/renewal, based on current [merit](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system)
+Monthly at the time of smart contract creation/renewal, based on current [merit](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system).
 
 **Why Open Source:**
  
@@ -46,13 +46,16 @@ Monthly at the time of smart contract creation/renewal, based on current [merit]
 
 For example, in the case of Disclosure Exchange: 
 
-* For usability and the above reasons, we will code the trading of DISC30 in the form of a GUI that the customer can download and run themselves. 
+* For usability and the above reasons, we will provide the free open source code for dynamic indexing and optimal trading of DISC30 in the form of a GUI that the customer can download and run themselves. 
 
-* For fee enforcement, we will keep the exchange api keys we use closed-source. Before completing the trade with the api keys, our code will verify that the customer's wallet has a valid smart contract with Disclosure Exchange or else create one for them.
+* If the customer does not wish to create their own 130 api keys with 130 exchanges, and would like the dynamic indexing and optimal trading to be continuous and automated, they can pay a 0.5% monthly service fee in return for this service. Since 
+i. the service fee is a percentage of the customer's fund holdings
+ii. the service is renewed monthly
+iii. Disclosure Exchange will be a registered investment advisor with the SEC
+iv. the registration is subject to renewal
+all parties are incentivized tO achieve a positive sum outcome through a series of checks and balances.
 
-* Fees are waived during the beta testing period.
-
-* The only Terms of Use are: customer agrees to pay, we agree to deliver the product/service and pay the workers.
+* The only Terms of Use are: customer agrees to abide by the software license and/or pay the DAO, DAO agrees to pay the workers, workers agree to deliver the product and/or service.
 
 **This solves sustainability, paywalls, ads, middlemen, ponzi schemes, etc, is fair to early investors/later investors/founding members/team members/customers, and allows us to keep our code open source and free, and our service ideal-driven and quality-focused.**
 
