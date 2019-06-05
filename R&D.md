@@ -32,7 +32,7 @@ Transparently
 
 Monthly at the time of smart contract creation/renewal, based on current [merit](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system).
 
-**Why Open Source:**
+** Open Source Code:**
  
 * attracts customers and contributors
 
@@ -46,9 +46,17 @@ Monthly at the time of smart contract creation/renewal, based on current [merit]
 
 For example, in the case of Disclosure Exchange: 
 
-* For usability and the above reasons, we will provide the free open source code for dynamic indexing and optimal trading of DISC30 in the form of a GUI that the customer can download and run themselves. 
+For usability and the above reasons, we will provide the free open source code for dynamic indexing and optimal trading of DISC30 in the form of a GUI that the customer can download and run themselves. 
 
-* If the customer does not wish to create their own 130 api keys with 130 exchanges, and would like the dynamic indexing and optimal trading to be continuous and automated, they can pay a 0.5% monthly service fee in return for this service. Since 
+**Service Fee-Based Service:**
+
+* saves time for customers
+
+* attracts servicers and founders
+
+For example, in the case of Disclosure Exchange:
+
+If the customer does not wish to create their own 130 api keys with 130 exchanges, and would like the dynamic indexing and optimal trading to be continuous and automated, they can pay a 0.5% monthly service fee in return for this service. Since 
 
 i. the service fee is a percentage of the customer's fund holdings
 
@@ -57,11 +65,13 @@ ii. the service is renewed monthly
 iii. Disclosure Exchange will be a registered investment advisor with the SEC
 
 iv. the registration is subject to renewal
+
 all parties are incentivized tO achieve a positive sum outcome through a series of checks and balances.
 
-* The only Terms of Use are: customer agrees to abide by the software license and/or pay the DAO, DAO agrees to pay the workers, workers agree to deliver the product and/or service.
+**Terms of Use**
+The only Terms of Use are: customer agrees to abide by the software license and/or pay the DAO, DAO agrees to pay the contributors, contributors agree to deliver the product and/or service.
 
-**This solves sustainability, paywalls, ads, middlemen, ponzi schemes, etc, is fair to early investors/later investors/founding members/team members/customers, and allows us to keep our code open source and free, and our service ideal-driven and quality-focused.**
+**This solves sustainability, paywalls, ads, middlemen, ponzi schemes, etc, is fair to sponsors/customers/found/team members, and allows us to keep our code open source and free, and our service ideal-driven and quality-focused.**
 
 ## Merit System
 
