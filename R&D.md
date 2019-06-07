@@ -4,7 +4,7 @@ Combining ideas from Aragon discussions, Native discussions, NY blockchain week,
 
 To be sustainable, funding must come directly from the DAO's products and/or services themselves. To be fair to customers and workers, we use an augmented token bonding curve and/or sponsorship and/or service fee combined funding mechanism:
 
-** Augmented Token Bonding Curve **
+**Augmented Token Bonding Curve**
 
 See https://blog.goodaudience.com/rewriting-the-story-of-human-collaboration-c33a8a4cd5b8 for an excellent explanation of augmented token bonding curves.
 
