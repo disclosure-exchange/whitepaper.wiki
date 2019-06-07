@@ -51,7 +51,7 @@ If the next investor contributes $10,000 + y to the reserve and $10,000 - y to t
 
 All 10,000 existing tokens are backed by $20,000 in the reserve, so y = $5,000, so $15,000 of the second investor's contribution goes to the reserve and the remaining $5,000 goes to the community fund.
 
-_Anyone can be an investor, and they choose where their investment goes and how much._
+**Anyone can be an investor, and they choose where their investment goes and how much.**
 
 If the second investor had contributed twice as much, $25,000 would go to the reserve and $15,000 would go the community fund, and the second investor would now own 10,000 tokens valued at $2 each and the first investor would now own 5,000 token valued at $2 each. 
 
