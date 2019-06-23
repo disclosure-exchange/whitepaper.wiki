@@ -6,7 +6,7 @@ To be sustainable, funding must come directly from the DAO's products and/or ser
 
 **Augmented Token Bonding Curve**
 
-We implement augmented token bonding curves in the investment model published by our researchers in [Augmented Token Bonding Curve Investment Model](https://hackmd.io/@themathematicianisin/BkikbN2kr). This article is publicly viewable and commentable (no sign-in required! doesn't work on phone browser). We welcome your feedback!
+We implement the augmented token bonding curves investment model published by our researchers in [Augmented Token Bonding Curve Investment Model](https://hackmd.io/@themathematicianisin/BkikbN2kr). This article is publicly viewable and commentable (no sign-in required! doesn't work on phone browser). We welcome your feedback.
 
 **Sponsorship**
 
