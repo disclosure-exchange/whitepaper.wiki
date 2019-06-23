@@ -7,10 +7,10 @@ anyone who contributes
 and/or 
 2. work.
 
-Anyone can 
-1. buy tokens 
+Anyone can become a member by
+1. buying tokens 
 and/or 
-2. PR/fork/create and work on anything.
+2. PR/forking/creating any project and working on it.
 
 ## Funding
 
