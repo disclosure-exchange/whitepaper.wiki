@@ -6,7 +6,7 @@ To be sustainable, funding must come directly from the DAO's products and/or ser
 
 **Augmented Token Bonding Curve**
 
-We implement augmented token bonding curves in the investment model published by our researchers at [Augmented Token Bonding Curve Investment Model](https://hackmd.io/@themathematicianisin/BkikbN2kr). This article is publicly viewable and commentable: We welcome your feedback!
+We implement augmented token bonding curves in the investment model published by our researchers in [Augmented Token Bonding Curve Investment Model](https://hackmd.io/@themathematicianisin/BkikbN2kr). This article is publicly viewable and commentable: We welcome your feedback!
 
 **Sponsorship**
 
@@ -14,9 +14,9 @@ Any individual, business, or organization that feels they benefit from a project
 
 For example, the tiers could be determined like the following: https://webpack.js.org
 
-**Service Fee (This Will Probably Change)**
+**Service Fee**
 
-If the customer would like additional services besides OSS software, they can pay a monthly service fee to the project fund in return for monthly service.
+If the customer would like service in addition to open source software, they pay a monthly service fee to the project fund in return for monthly service.
  
 For example, in the case of Disclosure Exchange:
 
