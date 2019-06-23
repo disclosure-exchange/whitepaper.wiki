@@ -1,5 +1,17 @@
 Combining ideas from Aragon discussions, Native discussions, NY blockchain week, CO Blockchain discussions, the literature (sources listed below), Vitalik Buterin, blockchains like Gitcoin, DAOs like Aragon, platforms like Wyzant, Github projects, and the community in general, we have the following draft of a simple DAO:
 
+## Membership
+A member of the DAO is 
+anyone who contributes
+1. funds 
+and/or 
+2. work.
+
+Anyone can 
+1. buy tokens 
+and/or 
+2. PR/fork/create and work on anything.
+
 ## Funding
 
 To be sustainable, funding must come directly from the DAO's products and/or services themselves. To be fair to customers and workers, we use an augmented token bonding curve and/or sponsorship and/or service fee combined funding mechanism:
