@@ -6,7 +6,7 @@ To be sustainable, funding must come directly from the DAO's products and/or ser
 
 **Augmented Token Bonding Curve**
 
-We implement augmented token bonding curves in the investment model published by our researchers in [Augmented Token Bonding Curve Investment Model](https://hackmd.io/@themathematicianisin/BkikbN2kr). This article is publicly viewable and commentable: We welcome your feedback!
+We implement augmented token bonding curves in the investment model published by our researchers in [Augmented Token Bonding Curve Investment Model](https://hackmd.io/@themathematicianisin/BkikbN2kr). This article is publicly viewable and commentable (no sign-in required! doesn't work on phone browser): We welcome your feedback!
 
 **Sponsorship**
 
@@ -56,7 +56,7 @@ ii. the project funds are distributed according to
 
 4. All of the above are displayed publicly on the DAO's website
 
-## Voting
+## Voting Without Voting
 
 The only way voting can be fair is if there are no votes involved. It is key that this process is continuous and self-amending:
 
@@ -95,6 +95,7 @@ A whiteboard/screenshare/chat-enabled chatroom for class/discussion use (anyone 
 ### V. Retirement Investments
 
 ## Resources
+* [Conviction Voting](https://medium.com/giveth/conviction-voting-34019bd17b10)
 * [Augmented Token Bonding Curve Investment Model](https://hackmd.io/@themathematicianisin/BkikbN2kr)
 * [Mechanism Design](http://www.cs.columbia.edu/coms6998-3/lecture1-auctions.pdf)
 * [Gibbard's Theorem](https://www.eecs.harvard.edu/cs286r/courses/fall11/papers/Gibbard73.pdf)
