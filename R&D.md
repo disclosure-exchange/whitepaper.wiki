@@ -64,7 +64,7 @@ i. each project member's merit is determined based on their contributions (by so
 
 ii. the project funds are distributed according to 
 
-(project member's merit)/(sum of all project members' merits) = fraction of project funds received project member
+(project member's merit)/(sum of all project members' merits) = fraction of project funds received by project member
 
 4. All of the above are displayed publicly on the DAO's website
 
