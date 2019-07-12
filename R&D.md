@@ -46,7 +46,7 @@ For example, in the case of Disclosure Exchange:
 
 * Transparently
 
-* Continuously at every time that incoming funds arrive to a project, based on [merit](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system).
+* Every time incoming funds arrive to a project, based on [merit](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system).
 
 ## Meritocracy
 
@@ -56,11 +56,13 @@ i. the project repository
 
 ii. the wallet address of the project fund
 
-2. Any member of the DAO can become a project member (receive funds according to merit) by adding their wallet address to the project (if someone wants to contribute but not receive merit ratings/funds they can directly fork/PR/join the repository)
+2. Any member of the DAO can become a project member (receive funds according to merit) by adding their wallet address to the project 
 
-3. Contributors to projects/subprojects/.../milestones/tasks/subtasks constantly use their tokens as votes to determine % conviction which determines % Community funding which goes to said project/subproject/.../milestone/task/subtask/contributor (see https://medium.com/giveth/conviction-voting-34019bd17b10)
+3. Contributors to projects/subprojects/.../milestones/tasks/subtasks constantly use their tokens as votes to determine % conviction which determines % incoming funding received by that project/subproject/.../milestone/task/subtask/contributor (see https://medium.com/giveth/conviction-voting-34019bd17b10)
 
-* Incoming funds to a project/subproject/etc. are distributed according to 
+i. Distribution of a project's funds is decided by the tokens of the contributors (workers, funders if applicable) of that project.
+
+ii. Incoming funds to a project are distributed among subprojects according to 
 
 (subproject's conviction)/(sum of all subprojects' convictions) = (funds received by subproject)/(total incoming funds to project)
 
@@ -69,15 +71,7 @@ ii. the wallet address of the project fund
 
 The only way voting can be fair is if there are no votes involved. It is key that this process is continuous and self-amending:
 
-1. Anyone makes a proposal anytime by:
-
-i. sending a pull request to
-
-or 
-
-ii. making a fork/branch from
-
-the current repository, associating it with a DAO project, and directly working on that.
+1. Anyone makes a proposal anytime by creating a project for it and directly working on it.
 
 2. Anyone votes for a proposal anytime by contributing to it. 
 
