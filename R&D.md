@@ -46,7 +46,7 @@ For example, in the case of Disclosure Exchange:
 
 * Transparently
 
-* Monthly at the time of smart contract creation/renewal, based on [merit](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system).
+* Continuously at every time that incoming funds arrive to a project, based on [merit](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system).
 
 ## Meritocracy
 
