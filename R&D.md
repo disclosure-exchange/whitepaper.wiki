@@ -60,13 +60,10 @@ ii. the wallet address of the project fund
 
 3. Contributors to projects/subprojects/.../milestones/tasks/subtasks constantly use their tokens as votes to determine % conviction which determines % Community funding which goes to said project/subproject/.../milestone/task/subtask/contributor (see https://medium.com/giveth/conviction-voting-34019bd17b10)
 
-i. each project member's merit is determined based on their contributions (by some combination of voting/ratings/reviews/repository metrics)
+* Incoming funds to a project/subproject/etc. are distributed according to 
 
-ii. the project funds are distributed according to 
+(subproject's conviction)/(sum of all subprojects' convictions) = (funds received by subproject)/(total incoming funds to project)
 
-(project member's merit)/(sum of all project members' merits) = fraction of project funds received by project member
-
-4. All of the above are displayed publicly on the DAO's website
 
 ## Voting Without Voting
 
