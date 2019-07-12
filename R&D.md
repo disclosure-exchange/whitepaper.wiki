@@ -48,7 +48,7 @@ For example, in the case of Disclosure Exchange:
 
 * Monthly at the time of smart contract creation/renewal, based on [merit](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system).
 
-## Merit System
+## Meritocracy
 
 1. Any member of the DAO can create a project in the DAO by specifying:
 
@@ -58,7 +58,7 @@ ii. the wallet address of the project fund
 
 2. Any member of the DAO can become a project member (receive funds according to merit) by adding their wallet address to the project (if someone wants to contribute but not receive merit ratings/funds they can directly fork/PR/join the repository)
 
-3. Each month, 
+3. Contributors to projects/subprojects/.../milestones/tasks/subtasks constantly use their tokens as votes to determine % conviction which determines % Community funding which goes to said project/subproject/.../milestone/task/subtask/contributor (see https://medium.com/giveth/conviction-voting-34019bd17b10)
 
 i. each project member's merit is determined based on their contributions (by some combination of voting/ratings/reviews/repository metrics)
 
