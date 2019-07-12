@@ -58,11 +58,11 @@ ii. the wallet address of the project fund
 
 2. Any member of the DAO can become a project member (receive funds according to merit) by adding their wallet address to the project 
 
-3. Contributors to projects/subprojects/.../milestones/tasks/subtasks constantly use their tokens as votes to determine % conviction which determines % incoming funding received by that project/subproject/.../milestone/task/subtask/contributor (see https://medium.com/giveth/conviction-voting-34019bd17b10)
+3. Members of projects/subprojects/.../milestones/tasks/subtasks/contributors constantly use their tokens as votes to determine % conviction which determines % incoming funding received by that project/subproject/etc. (see https://medium.com/giveth/conviction-voting-34019bd17b10)
 
-i. Distribution of a project's funds is decided by the tokens of the contributors (workers, funders if applicable) of that project.
+i. Distribution of a project's funds is decided by the tokens of its members.
 
-ii. Incoming funds to a project are distributed among subprojects according to 
+ii. Incoming funds to a project are distributed among its subprojects according to 
 
 (subproject's conviction)/(sum of all subprojects' convictions) = (funds received by subproject)/(total incoming funds to project)
 
