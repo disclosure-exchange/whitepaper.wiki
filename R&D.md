@@ -14,31 +14,9 @@ and/or
 
 ## Funding
 
-To be sustainable, funding must come directly from the DAO's products and/or services themselves. To be fair to customers and workers, we use an augmented token bonding curve and/or sponsorship and/or service fee combined funding mechanism:
+To be sustainable, funding must come directly from the DAO's products and/or services themselves. To be fair to investors/customers and workers, we use the equity and/or sponsorship and/or service fee combined mechanism published by our researchers in [Augmented Token Bonding Curve Investment Model](https://hackmd.io/@themathematicianisin/BkikbN2kr). This article is publicly viewable and commentable (no sign-in required! doesn't work on phone browser). We welcome your feedback.
 
-**Augmented Token Bonding Curve**
-
-We implement the augmented token bonding curve investment model published by our researchers in [Augmented Token Bonding Curve Investment Model](https://hackmd.io/@themathematicianisin/BkikbN2kr). This article is publicly viewable and commentable (no sign-in required! doesn't work on phone browser). We welcome your feedback.
-
-**Sponsorship**
-
-Any individual, business, or organization that feels they benefit from a project of the DAO can donate to the project fund in return for being featured on the DAO webpage as a sponsor.
-
-For example, the tiers could be determined like the following: https://webpack.js.org
-
-**Service Fee**
-
-If the customer would like service in addition to open source software, they pay a monthly service fee to the project fund in return for monthly service.
- 
-For example, in the case of Disclosure Exchange:
-
-1. Customer buys DISC30 token (dynamically updated cryptocurrency composition) --> smart contract --> 3rd-party custodial wallet
-
-2. Customer pays .5% monthly service fee (+ any exchange/gas fees) --> smart contract --> project fund
-
-3. Customer can withdraw funds anytime --> smart contract --> customer's wallet
-
-4. Customer pays withdrawal fee --> smart contract --> project fund
+## Meritocracy
 
 **Q: How do we decide/redetermine rules/fees/distribution of project funds?**
 
@@ -46,9 +24,7 @@ For example, in the case of Disclosure Exchange:
 
 * Transparently
 
-* Every time incoming funds arrive to a project, based on [merit](https://github.com/disclosure-exchange/whitepaper/wiki/R&D#merit-system).
-
-## Meritocracy
+* Every time incoming funds arrive to a project, based on merit.
 
 1. Any member of the DAO can create a project in the DAO by specifying:
 
@@ -58,7 +34,7 @@ ii. the wallet address of the project fund
 
 2. Any member of the DAO can become a project member (receive funds according to merit) by adding their wallet address to the project 
 
-3. Members of projects/subprojects/.../milestones/tasks/subtasks/contributors constantly use their tokens as votes to determine % conviction which determines % incoming funding received by that project/subproject/etc. (see https://medium.com/giveth/conviction-voting-34019bd17b10)
+3. Members of projects/subprojects/.../milestones/tasks/subtasks/contributors continuously use their tokens to determine (signal) % conviction (support) which determines % incoming funding received by that project/subproject/etc. (see https://medium.com/giveth/conviction-voting-34019bd17b10)
 
 i. Distribution of a project's funds is decided by the tokens of its members.
 
@@ -98,6 +74,7 @@ A whiteboard/screenshare/chat-enabled chatroom for class/discussion use (anyone 
 ### V. Retirement Investments
 
 ## Resources
+* [Optimal Resource Allocation](https://hackmd.io/@themathematicianisin/SyLhKHCWS)
 * [Conviction Voting](https://medium.com/giveth/conviction-voting-34019bd17b10)
 * [Augmented Token Bonding Curve Investment Model](https://hackmd.io/@themathematicianisin/BkikbN2kr)
 * [Mechanism Design](http://www.cs.columbia.edu/coms6998-3/lecture1-auctions.pdf)
