@@ -26,6 +26,7 @@ To be sustainable, funding must come directly from the DAO's products and/or ser
 
 * Every time incoming funds arrive to a project, based on merit.
 
+
 1. Any member of the DAO can create a project in the DAO by specifying:
 
 i. the project repository
@@ -34,7 +35,7 @@ ii. the wallet address of the project fund
 
 2. Any member of the DAO can become a project member (receive funds according to merit) by adding their wallet address to the project 
 
-3. Members of projects/subprojects/.../milestones/tasks/subtasks/contributors continuously use their tokens to determine (signal) % conviction (support) which determines % incoming funding received by that project/subproject/etc. (see https://medium.com/giveth/conviction-voting-34019bd17b10)
+3. Members of projects/subprojects/.../milestones/tasks/subtasks/contributors continuously use their tokens to determine (signal) % conviction (support) which determines % incoming funding received by that project/subproject/etc.
 
 i. Distribution of a project's funds is decided by the tokens of its members.
 
