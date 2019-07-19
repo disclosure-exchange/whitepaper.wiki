@@ -41,13 +41,13 @@ Any member of the DAO can become a project member (receive funds according to me
 
 **Step 3** 
 
-Members of projects/subprojects/.../milestones/tasks/subtasks/contributors continuously use their tokens to determine (signal) % conviction (support) which determines % incoming funding received by that project/subproject/etc.
+Members of projects continuously use their tokens to determine (signal) % conviction (support) which determines % of incoming project funds received by each subproject/…/task/subtask/contributor.
 
-i. Distribution of a project's funds is decided by the tokens of its members.
+**Step 4**
 
-ii. Incoming funds to a project are distributed among its subprojects according to 
+Incoming funds to a project are distributed among its subprojects according to current conviction:
 
-(subproject's conviction)/(sum of all subprojects' convictions) = (funds received by subproject)/(total incoming funds to project)
+(subproject's conviction)/(sum of all subprojects' convictions) = (incoming funds to subproject)/(incoming funds to project)
 
 
 ## Voting Without Voting
