@@ -14,7 +14,7 @@ and/or
 
 ## Funding
 
-To be sustainable, funding must come directly from the DAO's products and/or services themselves. To be fair to investors/customers and workers, we use the equity and/or sponsorship and/or service fee combined mechanism published by our researchers in [Augmented Token Bonding Curve Investment Model](https://hackmd.io/@themathematicianisin/BkikbN2kr). This article is publicly viewable and commentable (no sign-in required! doesn't work on phone browser). We welcome your feedback.
+To be sustainable, funding must come directly from the DAO's products and/or services themselves. To be fair to investors/customers and workers, we use the equity and/or sponsorship and/or service fee combined mechanism published by our researchers in [Augmented Token Bonding Curves](https://hackmd.io/@themathematicianisin/BkikbN2kr). This article is publicly viewable and commentable (no sign-in required! doesn't work on phone browser). We welcome your feedback.
 
 ## Meritocracy
 
@@ -41,13 +41,13 @@ Any member of the DAO can become a project member (receive funds according to me
 
 **Step 3** 
 
-Members of projects continuously use their tokens to signal % conviction (support) which determines % of incoming project funds received by each subproject/…/task/subtask/contributor (see [Conviction Voting](https://medium.com/giveth/conviction-voting-34019bd17b10)).
+Members of projects continuously use their tokens to signal % conviction (merit) which determines % of incoming project funds received by each subproject/…/task/subtask/contributor (see [Conviction Voting](https://medium.com/giveth/conviction-voting-34019bd17b10)).
 
 **Step 4**
 
-Incoming funds to a project are distributed among its subprojects according to current conviction (see [Optimal Resource Allocation](https://hackmd.io/@themathematicianisin/SyLhKHCWS)):
+Incoming funds to a project are distributed among its subprojects according to current merit (see [Optimization of Resource Allocation](https://hackmd.io/@themathematicianisin/SyLhKHCWS)):
 
-(subproject's conviction)/(sum of all subprojects' convictions) = (incoming funds to subproject)/(incoming funds to project)
+(subproject's merit)/(sum of all subprojects' merits) = (incoming funds to subproject)/(incoming funds to project)
 
 
 ## Voting by Contributing
