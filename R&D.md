@@ -14,7 +14,40 @@ and/or
 
 ## Funding
 
-To be sustainable, funding must come directly from the DAO's products and/or services themselves. To be fair to investors/customers and workers, we use the equity and/or sponsorship and/or service fee combined mechanism published by our researchers in [Augmented Token Bonding Curves](https://hackmd.io/@themathematicianisin/BkikbN2kr). This article is publicly viewable and commentable (no sign-in required! doesn't work on phone browser). We welcome your feedback.
+To be sustainable, funding must come directly from the DAO's products and/or services themselves. To be fair to investors/customers and workers, we use the equity and/or sponsorship and/or service fee combined mechanism published by our researchers in [Augmented Token Bonding Curves](https://hackmd.io/@themathematicianisin/BkikbN2kr). This article is publicly viewable and commentable (no sign-in required! doesn't work on phone browser). We welcome your feedback. 
+
+Basically, this is a way to create an economically self-sustaining organization, by rewarding contributors with:
+1) tokens whose value is tied to a good/service, in return for purchase of tokens
+2) the development of said good/service, in return for funding of projects.
+
+Anyone can contribute at any time, either as an investor or worker. Investors contribute funds to the organization's 
+1) Reserve Fund 
+2) Project Fund
+
+with the funds split as follows:
+
+### Goods
+For organizations providing goods, investments are split in a 
+
+𝜆 : 1−𝜆
+
+Reserve:Project ratio 
+
+set by the organization (for example, .1:.9 is fitting for an early-stage startup expecting high returns, while .5:.5 would be fitting for a mature startup with positive cash flow).
+
+### Services
+For organizations providing services, investors pay a
+
+1−𝜆%
+
+annual service fee
+
+on their purchased token holdings to the Project Fund (for example, 6% annually is reasonable for an index fund).
+
+Tokens can be:
+1) (**Equity**) redeemed for the underlying asset
+2) (**Currency**) exchanged for other tokens
+3) (**Utility**) used to purchase goods/services
 
 ## Meritocracy
 
