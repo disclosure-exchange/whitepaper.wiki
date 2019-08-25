@@ -44,7 +44,7 @@ annual service fee
 
 on their purchased token holdings to the Project Fund (for example, 6% annually is reasonable for an index fund).
 
-Tokens can be:
+Finally, tokens can be:
 1) (**Equity**) redeemed for the underlying asset
 2) (**Currency**) exchanged for other tokens
 3) (**Utility**) used to purchase goods/services
