@@ -14,7 +14,7 @@ and/or
 
 ## Funding
 
-To be sustainable, funding must come directly from the DAO's products and/or services themselves. To be fair to investors/customers and workers, we use the equity and/or sponsorship and/or service fee combined mechanism published by our researchers in [Augmented Token Bonding Curves](https://hackmd.io/@themathematicianisin/BkikbN2kr). This article is publicly viewable and commentable (no sign-in required! doesn't work on phone browser). We welcome your feedback. 
+To be sustainable, funding must come directly from the DAO's products and/or services themselves. To be fair to investors/customers and workers, we use the funding mechanism published by our researchers in [Augmented Token Bonding Curves](https://hackmd.io/@themathematicianisin/BkikbN2kr). This article is publicly viewable and commentable (no sign-in required! doesn't work on phone browser). We welcome your feedback. 
 
 Basically, this is a way to create an economically self-sustaining organization, by rewarding contributors with:
 1) tokens whose value is tied to a good/service, in return for purchase of tokens
@@ -76,7 +76,7 @@ Anyone can become a project member (receive funds according to merit) by adding 
 
 Members of a project continuously use their tokens to signal % merit (support) for the subprojects. The % of incoming project funds received by a subproject is equal to the current % merit held by the subproject (see [Optimization of Resource Allocation](https://hackmd.io/@themathematicianisin/SyLhKHCWS)):
 
-(subproject's merit)/(sum of all subprojects' merits) = (incoming funds to subproject)/(incoming funds to project)
+(subproject's merit)÷(sum of all subprojects' merits) = (incoming funds to subproject)÷(incoming funds to project)
 
 **Step 4**
 
@@ -95,7 +95,7 @@ The only way voting can be fair is if there are no votes involved. It is key tha
 ### I. "Decentralized Patreon" (*Currencyless* DAO)
 *Q*: Say a musician wants to make a living as a musician, without depending on copyright restrictions/paywalls/producer contracts/expensive venues/tours/conforming to mainstream tastes. How do we connect musicians that actually care with audiences that actually care, without the middleman?
 
-*A*: Well, the musician can create their own DAO using the funding and voting mechanisms described above, except there are no investors/tokens. Anyone can create a proposal (for example, concert/event times/dates/venues/collaborations) by forking the DAO (for example, to modify the calendar) and anyone can vote for any proposal by joining/contributing to that fork (for example, by rsvping/contributing subproposals), in other words the fork is just another DAO within the DAO (recursion! or fractal?).
+*A*: Well, the musician can create their own DAO using the funding and voting mechanisms described above, except there are no investors/tokens. Anyone can create a proposal (for example, concert/event times/dates/venues/collaborations) by forking the DAO (for example, to modify the calendar) and anyone can vote for any proposal by joining/contributing to that fork (for example, by rsvping/contributing work), in other words the fork is just another DAO within the DAO (recursive! and self-similar).
 
 ### II. Decentralized Academy
 
