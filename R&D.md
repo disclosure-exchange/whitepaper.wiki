@@ -1,4 +1,4 @@
-Combining ideas from Aragon discussions, Native discussions, NY blockchain week, CO Blockchain discussions, the literature (sources listed below), Vitalik Buterin, blockchains like Gitcoin, DAOs like Aragon, platforms like Wyzant, Github projects, and the community in general, we have the following draft of a simple DAO:
+Combining ideas from the Block chain Training Conference, Aragon discussions, Native discussions, NY Blockchain Week, CO Blockchain discussions, the literature (sources listed below), Vitalik Buterin, blockchains like Gitcoin, DAOs like Aragon, platforms like Wyzant, Github projects, and the community in general, we have the following draft of a simple DAO:
 
 ## Membership
 A member of the DAO is 
@@ -44,7 +44,7 @@ annual service fee
 
 on their purchased token holdings to the Project Fund (for example, 6% annually is reasonable for an index fund).
 
-Finally, tokens can be:
+Finally, tokens are a currency, as they can be:
 1) (**Equity**) redeemed for the underlying asset
 2) (**Currency**) exchanged for other tokens
 3) (**Utility**) used to purchase goods/services
@@ -70,18 +70,17 @@ ii. the wallet address of the project fund
 
 **Step 2**
 
-Any member of the DAO can become a project member (receive funds according to merit) by adding their wallet address to the project
+Anyone can become a project member (receive funds according to merit) by adding their wallet address to the project. 
 
 **Step 3** 
 
-Members of projects continuously use their tokens to signal % conviction (merit) which determines % of incoming project funds received by each subproject/…/task/subtask/contributor (see [Conviction Voting](https://medium.com/giveth/conviction-voting-34019bd17b10)).
-
-**Step 4**
-
-Incoming funds to a project are distributed among its subprojects according to current merit (see [Optimization of Resource Allocation](https://hackmd.io/@themathematicianisin/SyLhKHCWS)):
+Members of a project continuously use their tokens to signal % merit (support) for the subprojects. The % of incoming project funds received by a subproject is equal to the current % merit held by the subproject (see [Optimization of Resource Allocation](https://hackmd.io/@themathematicianisin/SyLhKHCWS)):
 
 (subproject's merit)/(sum of all subprojects' merits) = (incoming funds to subproject)/(incoming funds to project)
 
+**Step 4**
+
+This is applied recursively to each DAO/project/subproject/…/task/subtask/contributor.
 
 ## Voting by Contributing
 The only way voting can be fair is if there are no votes involved. It is key that this process is continuous and self-amending:
@@ -90,7 +89,7 @@ The only way voting can be fair is if there are no votes involved. It is key tha
 
 2. Anyone votes for a proposal anytime by contributing to it. 
 
-**The above by design addresses continuity, decentralization, consensus, futarchy, meritocracy, plutarchy, corruption (51% attack, collusion, nepotism, bribery, data abuse...), innovation, transparency, privacy, security (money laundering, sybil attack, prejudice, anonymity, single point of failure...), etc.**
+**The above by design addresses continuity, manipulation, enforcement, decentralization, consensus, futarchy, plutocracy, meritocracy, corruption (51% attack, collusion, nepotism, bribery, data abuse...), innovation, transparency, privacy, security (money laundering, sybil attack, prejudice, anonymity, single point of failure...), etc.**
 
 ## Other Use Cases
 ### I. "Decentralized Patreon" (*Currencyless* DAO)
@@ -113,6 +112,7 @@ A whiteboard/screenshare/chat-enabled chatroom for class/discussion use (anyone 
 ### V. Retirement Investments
 
 ## Resources
+* [Decentralizing Decentralization](https://github.com/vkli/BTC2019)
 * [Optimal Resource Allocation](https://hackmd.io/@themathematicianisin/SyLhKHCWS)
 * [Conviction Voting](https://medium.com/giveth/conviction-voting-34019bd17b10)
 * [Augmented Token Bonding Curve Investment Model](https://hackmd.io/@themathematicianisin/BkikbN2kr)
