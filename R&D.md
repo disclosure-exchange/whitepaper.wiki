@@ -76,7 +76,7 @@ Anyone can become a project member (receive funds according to merit) by adding 
 
 Members of a project continuously use their tokens to signal % merit (support) for the subprojects. The % of incoming project funds received by a subproject is equal to the current % merit held by the subproject (see [Optimization of Resource Allocation](https://hackmd.io/@themathematicianisin/SyLhKHCWS)):
 
-(subproject's merit)÷(sum of all subprojects' merits) = (incoming funds to subproject)÷(incoming funds to project)
+_subproject's merit ÷ sum of all subprojects' merits = incoming funds to subproject ÷ incoming funds to project_
 
 **Step 4**
 
