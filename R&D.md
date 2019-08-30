@@ -95,13 +95,13 @@ What if two projects conflict? This is a question of ownership (see [Questions](
 
 ## Ownership
 
-It's not about **ownership** of a product, but **competence** of the team building the product:
+It's not about **ownership** of a product, but **competence** of the teams building the products:
 
-1. The creator owns the particular instance they built.
-2. Investors (through the token bonding curve) are funding the competence of the team building the product, not the product itself.
+1. Each creator owns the particular instance they built.
+2. Investors (through the token bonding curve) are funding the competence of the teams building the product, not the product itself.
 3. This will take us to the [Future of Ideas](http://www.the-future-of-ideas.com/download/lessig_FOI.pdf).
 4. Good behavior is enforced by transparency:
- - lawyers -> fact checkers, provers
+ - Lawyers -> fact checkers, provers
  - Bad actors get shunned (no one wants to do business with them)
 
 ## Other Use Cases
