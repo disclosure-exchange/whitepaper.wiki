@@ -51,7 +51,7 @@ Finally, tokens are a currency, as they can be:
 
 ## Meritocracy
 
-**Q: How do we decide/redetermine rules/fees/distribution of project funds?**
+**Q: How do we allocate resources optimally?**
 
 **A:**
 
@@ -90,6 +90,19 @@ The only way voting can be fair is if there are no votes involved. It is key tha
 2. Anyone votes for a proposal anytime by contributing to it. 
 
 **The above by design addresses continuity, manipulation, enforcement, decentralization, consensus, futarchy, plutocracy, meritocracy, corruption (51% attack, collusion, nepotism, bribery, data abuse...), innovation, transparency, privacy, security (money laundering, sybil attack, prejudice, anonymity, single point of failure...), etc.**
+
+What if two projects conflict? This is a question of ownership (see [Questions](https://hackmd.io/@themathematicianisin/SyLhKHCWS#Questions)), basically:
+
+## Ownership
+
+It's not about **ownership** of a product, but **competence** of the team building the product:
+
+1. The creator owns the particular instance they built.
+2. Investors (through the token bonding curve) are funding the competence of the team building the product, not the product itself.
+3. This will take us to the [Future of Ideas](http://www.the-future-of-ideas.com/download/lessig_FOI.pdf).
+4. Good behavior is enforced by transparency:
+ - lawyers -> fact checkers, provers
+ - Bad actors get shunned (no one wants to do business with them)
 
 ## Other Use Cases
 ### I. "Decentralized Patreon" (*Currencyless* DAO)
