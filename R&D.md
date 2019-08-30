@@ -1,4 +1,4 @@
-Combining ideas from the Blockchain Training Conference, Aragon discussions, Native discussions, NY Blockchain Week, CO Blockchain discussions, the literature (sources listed below), Vitalik Buterin, blockchains like Gitcoin, DAOs like Aragon, platforms like Wyzant, Github projects, and the community in general, we have the following draft of a simple DAO:
+Combining ideas from the Blockchain Training Conference, Aragon discussions, Native discussions, NY Blockchain Week, CO Blockchain discussions, the literature (sources listed below), Vitalik Buterin, DAOs like Aragon, platforms like Wyzant, Github projects like Gitcoin, and the community in general, we have the following draft of a simple DAO:
 
 ## Membership
 A member of the DAO is 
