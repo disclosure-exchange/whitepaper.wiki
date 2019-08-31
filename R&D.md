@@ -66,15 +66,15 @@ Any member of the DAO can create a project in the DAO by specifying:
 
 i. the project repository
 
-ii. the wallet address of the project fund
+ii. the wallet address of the project fund (in, say, a readme file)
 
 **Step 2**
 
-Anyone can become a project member (receive funds according to merit) by adding their wallet address to the project. 
+Anyone can become a project member (receive funds according to merit) by adding their wallet address to the project (by, say, forking the project and updating the readme). 
 
 **Step 3** 
 
-Members of a project continuously use their tokens to signal % merit (support) for the subprojects. The % of incoming project funds received by a subproject is equal to the current % merit held by the subproject (see [Optimization of Resource Allocation](https://hackmd.io/@themathematicianisin/SyLhKHCWS)):
+Members of a project (they choose which fork to use) continuously use their tokens to signal % merit (support) for the subprojects. The % of incoming project funds received by a subproject is equal to the current % merit held by the subproject (see [Optimization of Resource Allocation](https://hackmd.io/@themathematicianisin/SyLhKHCWS)):
 
 _subproject's merit ÷ sum of all subprojects' merits = incoming funds to subproject ÷ incoming funds to project_
 
