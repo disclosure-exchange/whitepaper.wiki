@@ -1,4 +1,4 @@
-Combining ideas from the Blockchain Training Conference, Aragon discussions, Native discussions, NY Blockchain Week, CO Blockchain discussions, the literature (sources listed below), Vitalik Buterin, DAOs like Aragon, platforms like Wyzant, Github projects like Gitcoin, and the community in general, we have the following draft of a simple DAO:
+Combining ideas from the Blockchain Training Conference, Aragon discussions, Native discussions, NY Blockchain Week, CO Blockchain discussions, the literature (sources listed below), Vitalik Buterin, DAOs like Aragon, platforms like Wyzant, Github projects like Gitcoin, and the community in general, we have the following design of a simple DAO:
 
 ## Membership
 A member of the DAO is 
@@ -16,7 +16,9 @@ and/or
 
 To be sustainable, funding must come directly from the DAO's products and/or services themselves. To be fair to investors/customers and workers, we use the funding mechanism published by our researchers in [Augmented Token Bonding Curves](https://hackmd.io/@themathematicianisin/BkikbN2kr). This article is publicly viewable and commentable (no sign-in required! doesn't work on phone browser). We welcome your feedback. 
 
-Basically, this is a way to create an economically self-sustaining organization, by rewarding contributors with:
+As an interesting sidenote, this article proved that you can tell whether a currency is fully backed by its reserve by checking whether it satisfies R < C(R)p(R), which is only known to happen when R = aC^k. 
+
+Basically, Augmented Token Bonding Curves are a way to create an economically self-sustaining organization, by rewarding contributors with:
 1) tokens whose value is tied to a good/service, in return for purchase of tokens
 2) the development of said good/service, in return for funding of projects.
 
