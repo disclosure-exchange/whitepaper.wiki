@@ -14,7 +14,7 @@ and/or
 
 ## Funding
 
-To be sustainable, funding must come directly from the DAO's products and/or services themselves. To be fair to investors/customers and workers, we use the funding mechanism published by our researchers in [Augmented Token Bonding Curves](https://hackmd.io/@themathematicianisin/BkikbN2kr). This article is publicly viewable and commentable (no sign-in required! doesn't work on phone browser). We welcome your feedback. 
+To be sustainable, funding must come directly from the DAO's products and/or services themselves. To be fair to investors/customers and workers, we use the funding mechanism published by our researchers in [Augmented Token Bonding Curves](https://hackmd.io/@themathematicianisin/BkikbN2kr). This article is publicly viewable and commentable (no sign-in required! click anywhere then click speech bubble to comment). We welcome your feedback. 
 
 As an interesting sidenote, this article proved that you can tell whether a currency is fully backed by its reserve by checking whether it satisfies R < C(R)p(R), which is only known to happen when R = aC^k. 
 
