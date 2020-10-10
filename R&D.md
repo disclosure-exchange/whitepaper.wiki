@@ -47,9 +47,9 @@ annual service fee
 on their purchased token holdings to the Project Fund (for example, 6% annually is reasonable for an index fund).
 
 Finally, tokens are a currency, as they can be:
-1) (**Equity**) redeemed for the underlying asset
-2) (**Currency**) exchanged for other tokens
-3) (**Utility**) used to purchase goods/services
+1) Store of Value - redeemed for the underlying asset (**Equity**) 
+2) Medium of Exchange - exchanged for other tokens (**Currency**)
+3) Unit of Account - used to purchase goods/services (**Utility**)
 
 ## Meritocracy
 
